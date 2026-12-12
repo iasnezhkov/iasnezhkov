@@ -23,7 +23,7 @@
 
 | Project | Stack | What it does |
 |---|---|---|
-| **[pockd](https://github.com/iasnezhkov/pockd)** | C++20, Kotlin, WebUSB | Native Linux container daemon and OLED agent terminal for rooted Android 12+ (Debian 13 / Alpine 3.22, no VM or `proot`), two-way notification bridge, OAuth browser hand-off, and [browser installer](https://nonbiri.dev/pockd). |
+| **[pockd](https://github.com/iasnezhkov/pockd)** | Rust, Kotlin, WebUSB | Native Linux container daemon and agent terminal for rooted Android 12+ (Debian 13 / Alpine 3.22, no VM or `proot`), persistent workspace restore, QR handoff, USB OTG passthrough, two-way notification bridge, and [browser installer](https://nonbiri.dev/pockd). |
 
 ### iKKO MindOne
 
